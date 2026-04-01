@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="red.css">
+</head>
+<body>
+    <header>
+        <h1>AUTO LUXE</h1>
+        <nav class="nav-links">
+            <a href="cart.html" class="cart-link">
+                <i class="fa-solid fa-cart-shopping my-icon"></i>
+            </a>
+        </nav>
+    </header>
+    <main>
+        <section class="red">
+            
+                <img id="product-img" src="red.png">
+                 <div class="thumbnails" id="thumbnails"></div>
+                <p class="price">PRODUIT NETTOYAGE EXTERIEUR</p>
+                <p class="price">400</p>
+
+                <!-- QUANTITY -->
+                 <p>Quantity</p>
+                 <input type="number" id="qty" value="1" min="1">
+
+                <button class="add-btn" onclick="addToCart()">ADD TO CART</button>
+            
+        </section>
+    </main>
+
+
+<script>
+
+    function loadThumbnails(color) {
+  const container = document.getElementById("thumbnails");
+  container.innerHTML = "";
+
+  productImages[color].forEach((img) => {
+    let image = document.createElement("img");
+    image.src = img;
+    image.style.width = "70px";
+    image.style.cursor = "pointer";
+    image.style.margin = "5px";
+
+    image.onclick = () => {
+      document.getElementById("product-img").src = img;
+    };
+
+    container.appendChild(image);
+  });
+}
+
+let selectedColor = "red";
+
+const productImages = {
+  red: [
+    "red.png",
+    "red-edite.png"
+  ]
+};
+
+
+function addToCart() {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  let qty = document.getElementById("qty").value;
+
+  cart.push({
+    name: "PRODUIT NETTOYAGE EXTERIEUR",
+    price: 400,
+    qty: qty
+  });
+
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert("Added to cart ✅");
+}
+
+// Load default color on page open
+loadThumbnails("red");
+</script>
+
+</body>
+</html>

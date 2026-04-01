@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #eeeeee;
+  color: black;
+  overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  position: relative;
+}
+
+/* Push nav to the RIGHT */
+header nav {
+  margin-left: auto;
+}
+
+/* Center the title */
+header h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.logo {
+  width: 60px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #888;
+}
+.my-icon {
+  font-size: 25px;
+}
+main {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 80px auto 40px auto;
+}
+
+/* قسم الفيديوهات */
+.product h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  text-align: center;
+}
+
+.list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.list a {
+  width: 280px;
+  color: white;
+  text-decoration: none;
+  background: rgba(255 69 0 / 0.3);
+  border-radius: 15px;
+  padding: 10px;
+  transition: background 0.3s ease;
+  box-shadow: 0 0 10px #ff8c00;
+  text-align: center;
+}
+
+.list a:hover {
+  background: rgba(255 69 0 / 0.6);
+  border-radius: 30px;
+}
+
+.list img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}

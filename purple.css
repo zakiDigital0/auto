@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #eeeeee;
+  color: black;
+  overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  position: relative;
+}
+
+/* Push nav to the RIGHT */
+header nav {
+  margin-left: auto;
+}
+
+/* Center the title */
+header h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #eeeeee;
+  color: black;
+  overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+
+header {
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  position: relative;
+}
+
+/* Push nav to the RIGHT */
+header nav {
+  margin-left: auto;
+}
+
+/* Center the title */
+header h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.price {
+  font-weight: bold;
+}
+
+/* COLORS */
+.colors {
+  display: flex;
+  gap: 10px;
+}
+
+
+
+button {
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  background-color: black;
+  border-radius: 25px;
+  color: white;
+}
+
+.cart-link {
+  margin-top: o;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+}
+.colors,
+.sizes {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px auto;
+}
+
+#qty {
+  width: 70px;
+  text-align: center;
+  margin: 8px auto;
+  display: block;
+}
+
+
+
+.purple{
+  background: white;
+  padding: 20px;
+  width: 95%;          /* ✅ responsive */
+  max-width: 500px;    /* keeps it nice on PC */
+  border-radius: 12px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+#product-img {
+  width: 100%;         /* ✅ full width inside card */
+  max-width: 350px;    /* optional limit */
+  display: block;
+  margin: 15px auto;
+}
+.my-icon {
+  font-size: 25px;
+color:black;
+}
+.my-icon1 {
+  font-size: 25px;
+  color:black;
+}
